@@ -140,6 +140,7 @@ A curated collection of essential links and resources for Linux users, from offi
 - [Linux Academy](https://linuxacademy.com/) - Online training and certification for Linux and cloud technologies.
 - [edX Linux Courses](https://www.edx.org/learn/linux) - Free online courses from top universities.
 - [Coursera Linux Courses](https://www.coursera.org/courses?query=linux) - Online courses from top universities and companies.
+- [Learn Linux](https://buildforpeople.dev/learn/linux) - A free practice terminal in the browser, with lessons and nothing you type leaving the page.
 
 # Documentation
 - [The Linux Documentation Project](https://www.tldp.org/) - A comprehensive collection of Linux documentation.
